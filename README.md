@@ -1,7 +1,7 @@
 
 # House Price Prediction
 
-**A machine learning-based house price prediction system that estimates property prices based on different housing features.** Uses regression techniques to understand the relationship between property details and their selling prices and provides estimated prices based on user inputs.
+**A machine learning-based house price prediction and visualization system that analyzes housing data to estimate property prices and understand real estate trends.** Uses housing features to predict prices and visualizes patterns in the dataset to make the results easier to understand.
 
 Machine Learning Project · B.Tech CSE (AI & ML)
 
@@ -9,41 +9,54 @@ Machine Learning Project · B.Tech CSE (AI & ML)
 
 ## The problem
 
-House prices depend on several factors such as location, property size, number of rooms and other features. Estimating the correct price can be difficult because these factors affect the market value of a property differently.
+House prices depend on several factors such as location, property size, number of rooms and other housing features. Estimating the correct price can be difficult because these factors influence property values differently.
 
-Traditional price estimation methods may not always consider all these factors together.
-
-This project uses machine learning to analyze housing data, identify patterns and predict property prices based on the available property details.
+This project uses machine learning to analyze housing data, identify important patterns and predict house prices based on available property details. It also uses data visualization to understand housing trends and the relationship between different features and prices.
 
 ## Method
 
-The project follows a supervised machine learning approach to predict house prices using regression algorithms.
+The project follows a machine learning approach to analyze housing data and predict property prices.
 
 | Step | Component | Description |
 | --- | --- | --- |
-| 1 | Data Collection | Loads the housing dataset |
-| 2 | Data Preprocessing | Cleans the data and handles missing values |
-| 3 | Data Analysis | Studies relationships between housing features and prices |
-| 4 | Feature Selection | Identifies important features for prediction |
-| 5 | Model Training | Trains regression models using housing data |
-| 6 | Price Prediction | Predicts house prices based on input features |
-| 7 | Model Evaluation | Evaluates the performance of the trained model |
-
-The model learns from existing housing data and uses those patterns to estimate the price of a property with given features.
+| 1 | Data Collection | Loads housing data for analysis |
+| 2 | Data Preprocessing | Cleans the dataset and prepares it for training |
+| 3 | Data Analysis | Identifies patterns and relationships in housing data |
+| 4 | Data Visualization | Uses charts and graphs to understand housing trends |
+| 5 | Feature Selection | Identifies important features for price prediction |
+| 6 | Model Training | Trains machine learning models using housing data |
+| 7 | Price Prediction | Estimates house prices based on input features |
+| 8 | Model Evaluation | Evaluates the performance of the trained model |
 
 ## Features
 
 - Predicts house prices using machine learning.
-- Analyzes different housing features.
-- Processes and prepares housing data for model training.
-- Uses regression techniques for price prediction.
-- Provides estimated prices based on user inputs.
+- Analyzes housing data to identify important patterns.
+- Visualizes housing trends using charts and graphs.
+- Studies the relationship between property features and prices.
+- Provides estimated prices based on housing details.
+- Helps understand factors that influence property values.
 
 ## Machine Learning Approach
 
-The project uses regression-based machine learning techniques to predict continuous house prices.
+The project uses machine learning techniques to learn the relationship between housing features and their corresponding prices.
 
-The model learns the relationship between property features and their corresponding prices during training. Once trained, it can use new property details to generate price estimates.
+The trained model takes property-related inputs and generates an estimated house price. The predictions can be used to understand how different property characteristics affect the final price.
+
+## Data Visualization
+
+Data visualization is used to understand housing data and identify patterns that influence house prices.
+
+The project uses visual analysis to make the relationship between different property features and their prices easier to understand.
+
+The visualizations include:
+
+- Area vs House Price to understand how property size affects price.
+- House Price Distribution to understand the range of property prices.
+- Feature Analysis to study how different housing features influence prices.
+- Actual vs Predicted Prices to compare model predictions with actual values.
+
+These visualizations help in understanding the dataset and interpreting the model's predictions.
 
 ## Running it
 
@@ -65,7 +78,7 @@ Install the required libraries
 pip install -r requirements.txt
 ```
 
-Run the application if the project uses Streamlit
+Run the application if using Streamlit
 
 ```bash
 streamlit run app.py
@@ -86,15 +99,16 @@ House/
 
 ## Future Improvements
 
-- Integration of more real estate datasets.
-- Improved prediction accuracy using advanced regression models.
+- Integration of more housing datasets.
+- Improved prediction accuracy using advanced machine learning models.
 - Location-based house price analysis.
 - Comparison of different machine learning algorithms.
-- Development of a more interactive prediction dashboard.
+- More interactive data visualizations.
+- Development of an improved house price prediction dashboard.
 
 ## Technologies Used
 
-Python, Pandas, NumPy, Scikit-learn and Machine Learning.
+Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn and Streamlit.
 
 ---
 
